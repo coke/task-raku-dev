@@ -1,0 +1,39 @@
+{
+  "auth": "zef:coke",
+  "authors": [
+    "Will Coleda"
+  ],
+  "build-depends": [
+  ],
+  "depends": [
+      "App::Cal",
+      "App::Rak",
+      "App::Uni",
+      "App::Unicode::Mangle",
+      "App::Zef-Deps",
+      "App::SudokuHelper",
+      "App::Mi6",
+      "Cro::HTTP::Client",
+      "Doc::TypeGraph",
+      "fez",
+      "File::Temp",
+      "Math::Zeckendorf",
+      "Slang::Date",
+      "Test::META",
+      "RakuDoc::Test::Files"
+  ],
+  "description": "Collection of depends for a fresh raku install for Coke",
+  "license": "Artistic-2.0",
+  "name": "task-raku-dev",
+  "perl": "6.d",
+  "provides": {
+  },
+  "resources": [
+  ],
+  "source-url": "",
+  "tags": [
+  ],
+  "test-depends": [
+  ],
+  "version": "0.0.1"
+}
