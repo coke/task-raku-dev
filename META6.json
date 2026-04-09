@@ -8,12 +8,12 @@
   "depends": [
       "App::Cal",
       "App::Crag",
+      "App::Mi6",
       "App::Rak",
+      "App::SudokuHelper",
       "App::Uni",
       "App::Unicode::Mangle",
       "App::Zef-Deps",
-      "App::SudokuHelper",
-      "App::Mi6",
       "Cro::HTTP::Client",
       "Doc::TypeGraph",
       "fez",
@@ -24,11 +24,11 @@
       "IO::Socket::SSL",
       "JSON::Fast",
       "Math::Zeckendorf",
+      "RakuDoc::Test::Files",
       "Slang::Date",
       "Terminal::Spinners",
       "Test::META",
-      "Text::CSV",
-      "RakuDoc::Test::Files"
+      "Text::CSV"
   ],
   "description": "Collection of depends for a fresh raku install for Coke",
   "license": "Artistic-2.0",
