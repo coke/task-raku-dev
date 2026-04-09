@@ -1,19 +1,20 @@
 NAME
 ====
 
-task-raku-dev - blah blah blah
+task-raku-dev
 
 SYNOPSIS
 ========
 
-```raku
-use task-raku-dev;
+```
+zef install --deps-only https://github.com/coke/task-raku-dev.git
 ```
 
 DESCRIPTION
 ===========
 
-task-raku-dev is ...
+Provide an easy way to install a bunch of modules from the ecosystem whenever I have to deal with
+a new raku installation.
 
 AUTHOR
 ======
