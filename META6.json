@@ -28,7 +28,8 @@
       "Slang::Date",
       "Terminal::Spinners",
       "Test::META",
-      "Text::CSV"
+      "Text::CSV",
+      "URI::Encode"
   ],
   "description": "Collection of depends for a fresh raku install for Coke",
   "license": "Artistic-2.0",
