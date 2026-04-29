@@ -27,6 +27,7 @@
       "RakuDoc::Test::Files",
       "Slang::Date",
       "Terminal::Spinners",
+      "Terminal::LineEditor",
       "Test::META",
       "Text::CSV",
       "URI::Encode"
